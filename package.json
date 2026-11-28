@@ -1,0 +1,11 @@
+{
+  "name": "bank-management-system",
+  "version": "0.1.0",
+  "description": "Secure enterprise banking workspace - task tracking, role-based access and more.",
+  "private": true,
+  "scripts": {
+    "env": "node scripts/build-env.js",
+    "start": "node scripts/build-env.js && npx serve . -l 3000"
+  },
+  "license": "MIT"
+}

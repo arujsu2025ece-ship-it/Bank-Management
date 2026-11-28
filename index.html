@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bank Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+  <div id="system-banner" hidden></div>
+  <div class="shell">
+    <header id="navbar" class="navbar"></header>
+    <aside id="sidebar" class="sidebar"></aside>
+    <div id="scrim" class="scrim"></div>
+    <main id="app-content" class="main"></main>
+  </div>
+  <dialog id="app-dialog" class="task-dialog"></dialog>
+  <script src="src/env.js"></script>
+  <script src="src/config.js"></script>
+  <script src="src/data/tasks.js"></script>
+  <script src="src/components/SystemBanner.js"></script>
+  <script src="src/components/Navbar.js"></script>
+  <script src="src/components/Sidebar.js"></script>
+  <script src="src/components/TaskCard.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
